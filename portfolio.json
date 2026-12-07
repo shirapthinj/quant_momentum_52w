@@ -1,17 +1,17 @@
 {
-  "cash": 314.92727291868505,
+  "cash": 539.3017487487668,
   "initial_capital": 500000.0,
   "holdings": {
     "LAURUSLABS.NS": {
       "shares": 25,
       "entry_price": 1941.40775,
-      "peak_price": 2565.0,
+      "peak_price": 2592.0,
       "entry_date": "2026-08-30"
     },
     "DIVISLAB.NS": {
       "shares": 4,
       "entry_price": 9424.61575,
-      "peak_price": 12681.0,
+      "peak_price": 12841.0,
       "entry_date": "2026-09-21"
     },
     "SONACOMS.NS": {
@@ -29,19 +29,19 @@
     "CUPID.NS": {
       "shares": 145,
       "entry_price": 312.96875,
-      "peak_price": 432.95001220703125,
+      "peak_price": 439.8999938964844,
       "entry_date": "2026-10-05"
     },
     "SANSERA.NS": {
       "shares": 10,
       "entry_price": 4153.921745605469,
-      "peak_price": 5078.2998046875,
+      "peak_price": 5100.10009765625,
       "entry_date": "2026-10-26"
     },
     "ANANDRATHI.NS": {
       "shares": 19,
       "entry_price": 2233.3450000000003,
-      "peak_price": 2425.0,
+      "peak_price": 2436.0,
       "entry_date": "2026-10-26"
     },
     "ATHERENERG.NS": {
@@ -56,11 +56,11 @@
       "peak_price": 3471.800048828125,
       "entry_date": "2026-11-09"
     },
-    "LENSKART.NS": {
-      "shares": 61,
-      "entry_price": 745.4665005493165,
-      "peak_price": 744.3499755859375,
-      "entry_date": "2026-11-23"
+    "RUBICON.NS": {
+      "shares": 22,
+      "entry_price": 1983.170251098633,
+      "peak_price": 1980.199951171875,
+      "entry_date": "2026-12-07"
     }
   }
 }
