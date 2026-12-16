@@ -5,13 +5,13 @@
     "LAURUSLABS.NS": {
       "shares": 25,
       "entry_price": 1941.40775,
-      "peak_price": 2785.5,
+      "peak_price": 2837.199951171875,
       "entry_date": "2026-08-30"
     },
     "DIVISLAB.NS": {
       "shares": 4,
       "entry_price": 9424.61575,
-      "peak_price": 12875.0,
+      "peak_price": 12945.0,
       "entry_date": "2026-09-21"
     },
     "SONACOMS.NS": {
@@ -47,7 +47,7 @@
     "ATHERENERG.NS": {
       "shares": 27,
       "entry_price": 1577.3625000000002,
-      "peak_price": 2052.89990234375,
+      "peak_price": 2056.800048828125,
       "entry_date": "2026-10-26"
     },
     "GLAND.NS": {
@@ -59,7 +59,7 @@
     "RUBICON.NS": {
       "shares": 22,
       "entry_price": 1983.170251098633,
-      "peak_price": 1999.699951171875,
+      "peak_price": 2126.39990234375,
       "entry_date": "2026-12-07"
     }
   }
