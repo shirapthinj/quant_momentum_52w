@@ -17,7 +17,7 @@
     "SONACOMS.NS": {
       "shares": 58,
       "entry_price": 809.1118744506837,
-      "peak_price": 999.0,
+      "peak_price": 1005.0,
       "entry_date": "2026-09-28"
     },
     "CPPLUS.NS": {
@@ -41,13 +41,13 @@
     "ANANDRATHI.NS": {
       "shares": 19,
       "entry_price": 2233.3450000000003,
-      "peak_price": 2443.0,
+      "peak_price": 2505.0,
       "entry_date": "2026-10-26"
     },
     "ATHERENERG.NS": {
       "shares": 27,
       "entry_price": 1577.3625000000002,
-      "peak_price": 2061.0,
+      "peak_price": 2175.0,
       "entry_date": "2026-10-26"
     },
     "GLAND.NS": {
@@ -59,7 +59,7 @@
     "RUBICON.NS": {
       "shares": 22,
       "entry_price": 1983.170251098633,
-      "peak_price": 2126.39990234375,
+      "peak_price": 2158.0,
       "entry_date": "2026-12-07"
     }
   }
