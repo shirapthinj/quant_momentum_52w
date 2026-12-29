@@ -1,5 +1,5 @@
 {
-  "cash": 539.3017487487668,
+  "cash": 55455.30223138427,
   "initial_capital": 500000.0,
   "holdings": {
     "LAURUSLABS.NS": {
@@ -11,13 +11,13 @@
     "DIVISLAB.NS": {
       "shares": 4,
       "entry_price": 9424.61575,
-      "peak_price": 12945.0,
+      "peak_price": 13253.0,
       "entry_date": "2026-09-21"
     },
     "SONACOMS.NS": {
       "shares": 58,
       "entry_price": 809.1118744506837,
-      "peak_price": 1005.0,
+      "peak_price": 1010.0,
       "entry_date": "2026-09-28"
     },
     "CPPLUS.NS": {
@@ -25,12 +25,6 @@
       "entry_price": 3728.9850021972657,
       "peak_price": 4524.60009765625,
       "entry_date": "2026-09-28"
-    },
-    "CUPID.NS": {
-      "shares": 145,
-      "entry_price": 312.96875,
-      "peak_price": 470.1000061035156,
-      "entry_date": "2026-10-05"
     },
     "SANSERA.NS": {
       "shares": 10,
